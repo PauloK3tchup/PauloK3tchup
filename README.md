@@ -1,7 +1,7 @@
 <img src="THELICH.png" min-width="420px" max-width="420px" width="420px" align="right">
 
 <p align="left">
-Meu nome é Paulo César, eu sou formado no curso técnico de Informática para Internet no IFC e estou atualmente cursando Bacharelado em Sistemas de Informação. Meu maior interesse é na área de gamedev e também sou aspirante a artista.<br> Tenho vários projetos diferentes de jogos no meu <a href="https://paulok3tchup.itch.io" alt="itchio">Itch.io</a> e procuro sempre melhorá-los e mantê-los eles atualizados.
+Meu nome é Paulo César, eu sou formado no curso técnico de Informática para Internet no IFC e estou atualmente cursando Bacharelado em Sistemas de Informação. Meu maior interesse é na área de gamedev e em áreas artísticas.<br> Tenho vários projetos diferentes de jogos no meu <a href="https://paulok3tchup.itch.io" alt="itchio">Itch.io</a> e me esforço sempre para melhorar minhas habilidades de programação e desenho.
 </p>
 
 <p align="left">
